@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hey there 👋
 
-<!--
-**eeeyan1/eeeyan1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+4th-year BS Information Technology student at Jose Rizal University, Mandaluyong City, specializing in Machine Learning and Web Development. Aspiring frontend developer passionate about UI/UX design, responsive interfaces, and computer hardware systems like PC building and troubleshooting. Experienced in capstone projects, including full UI/UX for a government website (mmtvtc.com) using JS, CSS, and team collaboration.
 
-Here are some ideas to get you started:
+Tools and Languages:
+Languages: Java, HTML, JavaScript, CSS, Python, PHP
+Skills: UI/UX Design (wireframing, prototyping), PC Hardware Setup & Maintenance, System Troubleshooting
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+Certifications: 
+AI for Good (AI Singapore), AI for Impact Prompt Engineering (Cognizant), Wadhwani Foundation workshops (Interpersonal Skills, Impactful Writing, etc.)
+
+Email: ianemersonb@gmail.com
